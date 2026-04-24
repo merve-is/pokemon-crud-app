@@ -1,0 +1,65 @@
+{
+  "pokemons": [
+    {
+      "id": "1",
+      "name": "pikachu",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/25.png",
+      "type": "electric"
+    },
+    {
+      "id": "2",
+      "name": "charmander",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/4.png",
+      "type": "fire"
+    },
+    {
+      "id": "3",
+      "name": "squirtle",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/7.png",
+      "type": "water"
+    },
+    {
+      "id": "4",
+      "name": "bulbasaur",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1.png",
+      "type": "grass"
+    },
+    {
+      "id": "5",
+      "name": "jigglypuff",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/39.png",
+      "type": "fairy"
+    },
+    {
+      "id": "6",
+      "name": "meowth",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/52.png",
+      "type": "normal"
+    },
+    {
+      "id": "7",
+      "name": "psyduck",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/54.png",
+      "type": "water"
+    },
+    {
+      "id": "8",
+      "name": "snorlax",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/143.png",
+      "type": "normal"
+    },
+    {
+      "id": "9",
+      "name": "gengar",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/94.png",
+      "type": "ghost"
+    },
+    {
+      "id": "10",
+      "name": "eevee",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/133.png",
+      "type": "normal"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
